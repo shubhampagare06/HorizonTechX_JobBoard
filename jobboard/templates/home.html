@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoard | Career Portal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+        header {
+            background: #172554;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .hero {
+            background: #dbeafe;
+            text-align: center;
+            padding: 75px 20px;
+        }
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            color: #475569;
+            font-size: 17px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 45px 20px;
+        }
+        .container h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(220px, 1fr)
+            );
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 12px #0001;
+        }
+        .card h3 {
+            margin-bottom: 12px;
+        }
+        .card p {
+            color: #64748b;
+            margin-bottom: 20px;
+            min-height: 40px;
+        }
+        .card a {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 11px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        .card a:hover {
+            background: #1d4ed8;
+        }
+        footer {
+            background: #172554;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h2>JobBoard</h2>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/api/jobs/">Jobs</a>
+        <a href="/admin/">Admin</a>
+    </nav>
+</header>
+<section class="hero">
+    <h1>Find Your Dream Job</h1>
+    <p>
+        Discover opportunities, connect with employers
+        and build your career.
+    </p>
+</section>
+<main class="container">
+    <h2>Explore JobBoard</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Browse Jobs</h3>
+            <p>Explore available job opportunities.</p>
+            <a href="/api/jobs/">View Jobs</a>
+        </div>
+        <div class="card">
+            <h3>Employer Registration</h3>
+            <p>Create an employer account.</p>
+            <a href="/api/auth/register/employer/">Register</a>
+        </div>
+        <div class="card">
+            <h3>Candidate Registration</h3>
+            <p>Join as a job seeker.</p>
+            <a href="/api/auth/register/candidate/">Register</a>
+        </div>
+        <div class="card">
+            <h3>Login</h3>
+            <p>Access your account using your credentials.</p>
+            <a href="/api/auth/login/">Login API</a>
+        </div>
+        <div class="card">
+            <h3>Applications</h3>
+            <p>Track your submitted applications.</p>
+            <a href="/api/applications/">View Applications</a>
+        </div>
+        <div class="card">
+            <h3>Resume Management</h3>
+            <p>Upload and manage your resumes.</p>
+            <a href="/api/resumes/">My Resumes</a>
+        </div>
+        <div class="card">
+            <h3>Notifications</h3>
+            <p>Check your application updates.</p>
+            <a href="/api/notifications/">View Notifications</a>
+        </div>
+        <div class="card">
+            <h3>Employer Reports</h3>
+            <p>View recruitment and application reports.</p>
+            <a href="/api/reports/employer/">View Reports</a>
+        </div>
+    </div>
+</main>
+<footer>
+    <p>JobBoard | Django Job Portal Project</p>
+</footer>
+</body>
+</html>
